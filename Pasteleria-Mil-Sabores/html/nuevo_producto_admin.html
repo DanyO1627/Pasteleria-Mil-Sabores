@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Producto - Administrador</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/administrador.css">
+  <script src="../js/nuevo_producto_admin.js"defer></script>
+</head>
+<body>
+  <header class="admin-navbar d-flex align-items-center px-3 justify-content-between">
+  <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="../img/logo.png" alt="Logo" class="logo-img me-2">
+    <span>Panel de Inventario</span>
+  </a>
+  <a href="inventario.html" class="btn btn-secondary ms-auto">Volver a Inventario</a>
+</header>
+<main class="container my-5 d-flex justify-content-center">
+    <div class="form-box">
+      <h2 class="mb-4">Agregar Producto</h2>
+      <form id="form-editar">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" id="nombre" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label for="descripcion" class="form-label">Descripción</label>
+          <textarea id="descripcion" class="form-control" rows="3"></textarea>
+        </div>
+        <div class="mb-3">
+          <label for="precio" class="form-label">Precio</label>
+          <input type="number" id="precio" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label for="imagen" class="form-label">URL Imagen</label>
+          <input type="text" id="imagen" class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary w-100">💾 Guardar Cambios</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,133 @@
+:root{
+  --rosa: #f7b7c6;
+  --rosa-btn: #f8b7c2;
+  --cafe: #ad6735;
+}
+
+/* Botón mini con foto (flotante) */
+#chat-btn{
+  position: fixed;
+  bottom: 24px;           /* más separado del chat */
+  right: 24px;            /* un poco más a la derecha */
+  width: 90px;
+  height: 90px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,.2);
+  cursor: pointer;
+  z-index: 1000;          /* MENOR que el chat */
+  display: grid;
+  place-items: center;
+  transition: transform .15s ease;
+}
+
+#chat-btn img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* recorta redondo sin deformar */
+  border-radius: 50%;
+}
+
+#chat-btn:hover{ transform: scale(1.05); }
+
+/* Ocultar el botón cuando el chat está abierto
+   (tu JS ya cambia aria-expanded) */
+#chat-btn[aria-expanded="true"]{
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Ventana del chat: oculta por defecto, flotante */
+#chat-box{
+  position: fixed;
+  right: 24px;
+  bottom: 116px;          /* deja espacio para el botón */
+  width: 330px;
+  max-width: calc(100vw - 36px);
+  max-height: 70vh;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  display: none;          /* se muestra con JS */
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 2000;          /* por ENCIMA del botón */
+}
+
+.chat-header{
+  background: var(--cafe);
+  color: #fff;
+  padding: 10px 12px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+
+.chat-body{
+  background: var(--rosa);
+  padding:10px;
+  overflow-y:auto;
+  max-height:50vh;
+}
+
+.chat-footer{
+  display:flex; gap:6px;
+  padding:8px;
+  border-top:1px solid #eee;
+  background:#fff;
+}
+
+#chat-input{
+  flex:1;
+  padding:8px 10px;
+  border:1px solid #e6e6e6;
+  border-radius:8px;
+}
+
+#chat-send{
+  background: var(--rosa-btn);
+  color: var(--cafe);
+  border:0;
+  padding:8px 12px;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+#chat-send:hover{
+  background: var(--cafe);
+  color:#fff;
+}
+
+.bot-msg{
+  background: var(--rosa-btn);
+  color: var(--cafe);
+  padding:8px 10px;
+  border-radius:10px;
+  margin:6px 0;
+  font-size:14px;
+}
+
+.user-msg{
+  background:#f1f1f1;
+  padding:8px 10px;
+  border-radius:10px;
+  margin:6px 0;
+  text-align:right;
+  font-size:14px;
+}
+
+/* Móvil: que todo encaje sin tapar el input */
+@media (max-width: 420px){
+  #chat-btn{
+    bottom: 18px;
+    right: 18px;
+    width: 72px;
+    height: 72px;
+  }
+  #chat-box{
+    right: 12px;
+    bottom: 98px;             /* deja hueco para el botón en móvil */
+    width: calc(100vw - 24px);
+  }
+}

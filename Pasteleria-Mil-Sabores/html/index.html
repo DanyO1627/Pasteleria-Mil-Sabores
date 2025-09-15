@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pastelería Mil Sabores</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Tus estilos -->
+  <link rel="stylesheet" href="../css/index.css">
+  <!-- Estilos del chatbot: en el HEAD, no abajo -->
+  <link rel="stylesheet" href="../css/chatbot.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar-site">
+      <a class="brand" href="#">
+        <img src="../img/logo.png" alt="Logo de la tienda" class="logo-img">
+        <span>Pastelería Mil Sabores</span>
+      </a>
+
+      <nav class="menu" aria-label="principal">
+        <a href="#">Home</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="blog.html">Blog</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <div class="cta">
+        <a class="cart" href="carrito.html">
+          <img src="../img/carrito.png" alt="Carrito" class="icon-cart">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main>
+    <div class="container">
+    <div class="cta-login">
+      <a class="btn-login" href="../html/registro_index.html">Registrarse</a>
+      <a class="btn-login" href="../html/iniciar_sesion.html">/Iniciar sesión</a>
+    </div>
+  </div>
+    <section class="hero" id="inicio">
+      <div class="hero-left">
+        <h1>TIENDA ONLINE</h1>
+        <p class="lead">Envíos rápidos y productos seleccionados con cariño.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#Ofertas">Ver Productos</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="../img/chef.png" alt="Chef">
+      </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="productos">
+      <h2>Nuestros productos</h2>
+      <div class="grid">
+        <article class="card-producto">
+          <img src="../img/torta_tres_leches_8910_orig.jpg" alt="Producto 1">
+          <div class="info">
+            <h3>Torta tres leches</h3>
+            <span class="precio">$20.000</span>
+          </div>
+        </article>
+        
+        <article class="card-producto">
+          <img src="../img/3.png" alt="Producto 2">
+          <div class="info">
+            <h3>Tartaleta de frambuesa</h3>
+            <span class="precio">$22.000</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/Tarta-de-manzana-ajustada-web-570x458.jpg" alt="Producto 3">
+          <div class="info">
+            <h3>Tarta de manzana</h3>
+            <span class="precio">$15.500</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/cheesecake.jpg" alt="Producto 4">
+          <div class="info">
+            <h3>Cheesecake</h3>
+            <span class="precio">$15.000</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/torta chocolate.png" alt="Producto 5">
+          <div class="info">
+            <h3>Torta de chocolate</h3>
+            <span class="precio">$9.990</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/torta para 8p.jpg" alt="Producto 6">
+          <div class="info">
+            <h3>Torta chocolate blanco</h3>
+            <span class="precio">$19.500</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/torta_san felipe.jpeg" alt="Producto 7">
+          <div class="info">
+            <h3>Torta San Felipe</h3>
+            <span class="precio">$17.000</span>
+          </div>
+        </article>
+
+        <article class="card-producto">
+          <img src="../img/tortap.png" alt="Producto 8">
+          <div class="info">
+            <h3>Torta san Daniela</h3>
+            <span class="precio">$20.000</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mt-5">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-3">
+          <h5>📍 Dirección</h5>
+          <p>Av. Providencia 1900, Santiago, Chile</p>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <h5>📞 Contacto</h5>
+          <p>Tel: +56 986739543</p>
+          <p>Email: contacto@mil-sabores.cl</p>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <h5>🌐 Síguenos</h5>
+          <a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+
+      <hr>
+      <p class="text-center mb-0">&copy; <span id="anio"></span> Pastelería Mil Sabores - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <!-- CHATBOT: un solo bloque -->
+<div id="chat-box" role="dialog" aria-label="Chat Pastelería" aria-modal="false">
+  <div class="chat-header">
+    <strong>Chat Pastelería 🍰</strong>
+    <button id="chat-close" aria-label="Cerrar">✕</button>
+  </div>
+  <div id="chat-body" class="chat-body">
+    <div class="bot-msg">Hola 👋 ¿En qué te ayudo hoy?</div>
+  </div>
+  <form id="chat-form" class="chat-footer" autocomplete="off">
+    <input id="chat-input" type="text" placeholder="Escribe tu mensaje…">
+    <button type="submit" id="chat-send">Enviar</button>
+  </form>
+</div>
+
+<!-- Botón flotante con foto -->
+<button id="chat-btn" aria-label="Abrir chat" aria-expanded="false">
+  <img src="../img/chatbot.png" alt="Abrir chat Pastelería" />
+</button>
+
+<!-- JS (en orden, sin duplicados) -->
+<script src="../js/index.js"></script>
+<script src="../js/chatbot.js"></script>
+<script src="../js/footer.js"></script>
+</body>
+</html>
+
+</body>
+</html>

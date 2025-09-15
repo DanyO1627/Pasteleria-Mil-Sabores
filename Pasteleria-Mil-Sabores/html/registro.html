@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pasteleria mil sabores</title>
+  <!-- el ../ es para retroceder y poder acceder a las otras carpetas como a css, js y img siempre hay que poner ../ antes -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/registro.css">
+  <script src="../js/registro.js"> </script>
+</head>
+<body>
+<header>
+<div class="container navbar-site">
+  <!-- logo -->
+<a class="brand" href="#">
+<img src="../img/logo.png" alt="Logo de la tienda" class="logo-img">
+  <span>Pastelería Mil Sabores</span>
+</a>
+<!-- Menú centrado -->
+<nav class="menu" aria-label="principal">
+<a href="index.html">Home</a>
+<a href="productos.html">Productos</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="blog.html">Blog</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+<!-- Carrito a la derecha -->
+<div class="cta">
+<a class="cart" href="carrito.html">
+<img src="../img/carrito.png" alt="Carrito" class="icon-cart">  
+</a>
+</div>
+</div>
+</header>
+
+<main>
+  <div class="container mt-5">
+  <h2 class="mb-4">Formulario de Registro</h2>
+  <div id="mensajes"></div>
+
+  <form id="formRegistro">
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre completo</label>
+      <input type="text" id="nombre" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Correo electrónico</label>
+      <input type="email" id="email" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="clave1" class="form-label">Contraseña</label>
+      <input type="password" id="clave1" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="clave2" class="form-label">Confirmar Contraseña</label>
+      <input type="password" id="clave2" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="telefono" class="form-label">Telefono (opcional)</label>
+      <input type="tel" id="telefono" class="form-control">
+    </div>
+
+    <div class="row-form">
+  <div class="mb-3">
+    <label for="region" class="form-label-reg">Región</label>
+    <select id="region" class="form-select" onchange="cambiarComunas()">
+      <option value="">Seleccione una región</option>
+      <option value="ari">Arica y Parinacota</option>
+      <option value="tara">Tarapacá</option>
+      <option value="anto">Antofagasta</option>
+      <option value="ata">Atacama</option>
+      <option value="coqui">Coquimbo</option>
+      <option value="v">Valparaíso</option>
+      <option value="rm">Región Metropolitana</option>
+      <option value="liber">Libertador General Bernardo O'Higgins</option>
+      <option value="maule">Maule</option>
+      <option value="ñuble">Ñuble</option>
+      <option value="biobio">Biobío</option>
+      <option value="arau">La Araucanía</option>
+      <option value="rios">Los Ríos</option>
+      <option value="lag">Los Lagos</option>
+      <option value="aysen">Aysén</option>
+      <option value="maga">Magallanes</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="comuna" class="form-label-reg">Comuna</label>
+    <select id="comuna" class="form-select">
+      <option value="">Seleccione una comuna</option>
+    </select>
+  </div>
+</div>
+    <button type="button" class="btn btn-primary" onclick="validarFormulario()">Registrar</button>
+  </form>
+</div>
+</main>
+</body>
+</html>

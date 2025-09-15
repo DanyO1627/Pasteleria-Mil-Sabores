@@ -1,0 +1,160 @@
+:root {
+  --rosa: #FFD1DC;
+  --rosa-btn: #FFC0CB;
+  --card: #f8dada; /* 🔹 nuevo rosa clarito */
+  --cafe: #775e4d;
+}
+
+
+body {
+  background-color: #F5F5F5; /* fondo suave, NO rosado fuerte */
+}
+
+.form-box {
+  background: #fff; /* caja blanca */
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+
+
+
+
+/* Botón nuevo producto */
+.btn-nuevo {
+  background-color: var(--rosa-suave);
+  color: var(--cafe);
+  border: none;
+  font-weight: bold;
+  padding: 10px 24px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+.btn-nuevo:hover {
+  background-color: var(--cafe);
+  color: #F5F5F5; /*TAMPOCO FUNCIONA*/
+}
+
+/* Lista de inventario */
+.inventario-lista {
+  background: #f8dada; /* igual que navbar */
+  width: 100%;
+  min-height: 60vh;
+}
+
+/* para el fondo de los productos 
+no funciona*/
+.color3 { background: #ffffff; }
+
+
+/* Tarjeta de producto */
+.inventario-card {
+  background: var(--rosa-suave);
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Imagen cuadrada */
+.inventario-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.card-producto {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* alinea contenido */
+  height: 100%; 
+}
+
+.card-producto .info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* precio siempre abajo */
+}
+
+
+
+/* Botón primario (guardar, nuevo producto) */
+.btn-primary {
+  background-color: #f7a8b8; /* rosa más clarito */
+  border: none;
+  color: var(--cafe);
+  font-weight: bold;
+  border-radius: 30px; /* más redondo */
+}
+
+.btn-primary:hover {
+  background-color: var(--cafe);
+  color: #fff;
+}
+
+/* Botón secundario (volver, cancelar) */
+.btn-secondary {
+  background-color: var(--rosa-btn);
+  color: var(--cafe);
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+.btn-secondary:hover {
+  background-color: #5a4634;
+  color: #fff;
+}
+
+
+/* TODO SOBRE LA NAVBAR DE INVENTARIO */
+
+
+
+.admin-navbar h1 {
+  font-size: 1.5rem;
+  color: var(--cafe);
+  margin: 0;
+}
+
+/* Logo más pequeño */
+.logo-img {
+  height: 49px;             /* ajusta el tamaño aquí */
+  width: auto;
+  margin-right: 13px;
+  vertical-align: middle;
+}
+
+/* Marca y texto alineados */
+.navbar-brand span,
+header.admin-navbar h1 {
+  font-size: 1.2rem;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+/* Opcional: botones y links más pequeños */
+.btn,
+.btn-sm {
+  font-size: 0.95rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.admin-navbar {
+  background-color: #f8dada;/* mismo fondo que productos */
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 18px;
+  padding-right: 18px;
+  min-height: 56px;
+  
+}

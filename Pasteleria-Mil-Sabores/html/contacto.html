@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pasteleria mil sabores</title>
+  <!-- el ../ es para retroceder y poder acceder a las otras carpetas como a css, js y img siempre hay que poner ../ antes -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/contacto.css">
+  <script src="../js/contacto.js"> </script>
+</head>
+<body>
+<header>
+<div class="container navbar-site">
+  <!-- logo -->
+<a class="brand" href="#">
+<img src="../img/logo.png" alt="Logo de la tienda" class="logo-img">
+  <span>Pastelería Mil Sabores</span>
+</a>
+<!-- Menú centrado -->
+<nav class="menu" aria-label="principal">
+<a href="#">Home</a>
+<a href="productos.html">Productos</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="blog.html">Blog</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+<!-- Carrito a la derecha -->
+<div class="cta">
+<a class="cart" href="carrito.html">
+<img src="../img/carrito.png" alt="Carrito" class="icon-cart">  
+</a>
+</div>
+</div>
+</header>
+<main>
+  <img src="../img/logo.png" alt="Logo de la tienda" class="logo-formulario-img">
+  <h1>Pasteleria Mil Sabores</h1>
+  <div class="container mt-5">
+  <div id="mensajes"></div>
+
+  <form id="formRegistro">
+    <h2 class="mb-4">Formulario de Contacto</h2>
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre completo</label>
+      <input type="text" id="nombre" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Correo electrónico</label>
+      <input type="email" id="email" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label for="contenido" class="form-label">Contenido</label>
+      <textarea id="contenido" class="form-control" rows="6" placeholder="Escribe tu mensaje aquí..."></textarea>
+    </div>
+
+    <button type="button" class="btn btn-primary" onclick="validarFormulario()">Enviar</button>
+  </form>
+</div>
+</main>
+</body>
+</html>

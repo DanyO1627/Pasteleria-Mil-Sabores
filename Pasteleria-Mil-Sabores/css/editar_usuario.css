@@ -1,0 +1,376 @@
+:root {
+  --bg: #fffaf9;      /* fondo suave */
+  --card: #f8dada;    /* fondo de tarjetas */
+  --ink: #5a4634;     /* café claro para texto */
+  --muted: #9c8575;   /* café tenue */
+  --brand: #d8a1a7;   /* palo rosa */
+  --brand-dark: #c48990; /* tono más oscuro para hover */
+  --border: #e7e7ea;
+  --success: #28a745;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --secondary: #6c757d;
+}
+
+* { 
+  box-sizing: border-box; 
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+a { 
+  color: inherit; 
+  text-decoration: none; 
+}
+
+/* ===== Navbar superior ===== */
+.navbar {
+  background: #fceff0 !important;      /* rosa pálido */
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+.navbar-brand {
+  color: var(--ink) !important;
+  font-weight: 600;
+  transition: color .3s;
+}
+
+.navbar-brand:hover {
+  color: var(--brand) !important;
+}
+
+.navbar-text {
+  color: var(--muted) !important;
+  font-size: 14px;
+}
+
+/* ===== Main Content ===== */
+main {
+  min-height: calc(100vh - 120px);
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 900px;
+}
+
+/* ===== Card Principal ===== */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+  overflow: hidden;
+}
+
+.card-header {
+  background: var(--brand) !important;
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+}
+
+.card-title {
+  color: #fff !important;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 28px;
+  background: #fff;
+}
+
+/* ===== Secciones ===== */
+h5.text-muted {
+  color: var(--ink) !important;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.border-bottom {
+  border-bottom: 2px solid var(--border) !important;
+  padding-bottom: 8px;
+}
+
+/* ===== Formulario ===== */
+.form-label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.form-control, 
+.form-select {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fff;
+  transition: all .3s ease;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(216, 161, 167, 0.15);
+  outline: none;
+}
+
+.form-control::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+/* Text helper */
+.form-text {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* ===== Estado del usuario ===== */
+#estadoActual .badge {
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.badge.bg-success {
+  background-color: var(--success) !important;
+}
+
+.badge.bg-warning {
+  background-color: var(--warning) !important;
+}
+
+.badge.bg-danger {
+  background-color: var(--danger) !important;
+}
+
+.badge.bg-secondary {
+  background-color: var(--secondary) !important;
+}
+
+/* ===== Botones ===== */
+.btn {
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all .3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  border: 1px solid;
+}
+
+.btn-primary {
+  background: var(--brand);
+  color: #fff;
+  border-color: var(--brand);
+}
+
+.btn-primary:hover {
+  background: var(--brand-dark);
+  border-color: var(--brand-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(216, 161, 167, 0.3);
+}
+
+.btn-secondary {
+  background: var(--secondary);
+  color: #fff;
+  border-color: var(--secondary);
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+  border-color: #5a6268;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  background: transparent;
+  color: var(--brand);
+  border-color: var(--brand);
+}
+
+.btn-outline-primary:hover {
+  background: var(--brand);
+  color: #fff;
+}
+
+/* ===== Mensajes de validación ===== */
+#mensajes {
+  margin-bottom: 20px;
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  border: 1px solid;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+.alert ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.alert li {
+  margin-bottom: 4px;
+}
+
+/* ===== Validación de campos ===== */
+.is-invalid {
+  border-color: var(--danger);
+}
+
+.invalid-feedback {
+  color: var(--danger);
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* ===== Iconos ===== */
+.fas, .far {
+  width: 16px;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .card-body {
+    padding: 20px;
+  }
+  
+  .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .d-flex.justify-content-between > div:last-child {
+    display: flex;
+    gap: 10px;
+  }
+  
+  h5.text-muted {
+    font-size: 16px;
+  }
+  
+  .card-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .row .col-md-6 {
+    margin-bottom: 20px;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .d-flex.justify-content-between > div:last-child {
+    flex-direction: column;
+  }
+}
+
+/* ===== Animaciones sutiles ===== */
+.card {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-control, .form-select, .btn {
+  transition: all .3s ease;
+}
+
+/* ===== Estados de hover mejorados ===== */
+.form-control:hover:not(:focus) {
+  border-color: #c0c4cc;
+}
+
+.card {
+  transition: box-shadow .3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 32px rgba(0,0,0,.12);
+}
+
+/* ===== Mejoras visuales adicionales ===== */
+.row.mb-4:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+/* Loading state para botones */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Estilo para campos obligatorios */
+.form-label::after {
+  content: '';
+}
+
+.form-label:has-text('*')::after,
+.form-label[data-required="true"]::after {
+  content: ' *';
+  color: var(--danger);
+}

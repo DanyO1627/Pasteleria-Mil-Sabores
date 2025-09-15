@@ -1,0 +1,89 @@
+<!doctype html> 
+<html lang="es">
+<head>
+  <!-- Configuración básica -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard — Pastelería</title>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="../css/home_admin.css">
+  
+  <!-- Iconos de Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="layout">
+   
+    <!-- Sidebar lateral con menú -->
+    <aside class="sidebar" id="sidebar">
+        <a href="../html/index.html" class="sb-brand">
+            <i class="fa-solid fa-cookie-bite"></i>
+            <span>Compañía</span>
+        </a>
+
+      <!-- Primer menú de navegación y poner los link de las otras paginas-->
+      <nav class="sb-nav">
+        <a class="sb-link active" href="#">
+          <i class="fa-solid fa-table-columns"></i><span>Panel de control</span>
+        </a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-receipt"></i><span>Ordenes</span></a>
+        <a class="sb-link" href="inventario.html"><i class="fa-solid fa-boxes-stacked"></i><span>Inventario</span></a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-file-invoice-dollar"></i><span>Informes</span></a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-people-group"></i><span>Empleados</span></a>
+        <a class="sb-link" href="usuario_admin.html"><i class="fa-solid fa-user"></i><span>Clientes</span></a>
+      </nav>
+
+      <!-- Separador -->
+      <div class="sb-sep"></div>
+
+      <!-- Segundo menú de navegación -->
+      <nav class="sb-nav">
+        <a class="sb-link" href="#"><i class="fa-solid fa-gear"></i><span>Configuracion</span></a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-tag"></i><span>Ofertas</span></a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-magnifying-glass"></i><span>Buscar</span></a>
+        <a class="sb-link" href="#"><i class="fa-solid fa-circle-question"></i><span>Ayuda</span></a>
+      </nav>
+
+      <!-- Perfil al final del sidebar -->
+      <a class="sb-profile" href="#">
+        <i class="fa-solid fa-user-circle"></i><span>Admin</span>
+      </a>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main">
+      <!-- Barra superior -->
+      <header class="topbar">
+        <!-- Botón para abrir/cerrar menú -->
+        <button class="icon-btn" id="toggleBtn" aria-label="Abrir/cerrar menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <h1>¡HOLA Administrador!</h1>
+        <!-- Botón de notificaciones -->
+        <button class="icon-btn" aria-label="Notificaciones">
+          <i class="fa-regular fa-bell"></i>
+        </button>
+      </header>
+
+      <!-- Panel grande -->
+      <section class="panel panel--tall">
+        <div class="panel-inner">
+          <p>Resumen general.</p>
+        </div>
+      </section>
+
+      <!-- Panel más pequeño -->
+      <section class="panel">
+        <div class="panel-inner">
+          <p>Últimos pedidos.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Script para interacciones  -->
+  <script src="../js/home_admin.js"></script>
+</body>
+</html>
+

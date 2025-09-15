@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventario - Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/administrador.css">
+  <script src="../js/data_productos.js" defer></script>
+  <script src="../js/inventario.js" defer></script>
+</head>
+<body>
+
+<!-- 🔹 Navbar admin -->
+<header class="admin-navbar d-flex align-items-center px-3">
+  <a class="navbar-brand d-flex align-items-center" href ="home_admin.html">
+    <img src="../img/logo.png" alt="Logo" class="logo-img me-2">
+    <span>Panel de Inventario</span>
+  </a>
+</header>
+
+  <main class="container my-4">
+
+    <!-- Botón nuevo producto -->
+    <div class="text-end mb-3">
+      <a href="nuevo_producto_admin.html" class="btn btn-nuevo">+ Nuevo Producto</a>
+    </div>
+
+    <!-- Lista de productos -->
+    <div class="inventario-lista p-4 rounded shadow-sm">
+      <h2 class="mb-4">Lista de Productos</h2>
+      <div id="lista-inventario" class="row g-3">
+        <div class="inventario-card color1">
+        <!-- Se cargan con inventario.js -->
+      </div>
+    </div>
+        </div>
+  </main>
+
+</body>
+</html>

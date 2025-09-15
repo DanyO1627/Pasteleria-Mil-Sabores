@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pastelería Mil Sabores</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!--llamando stylo -->
+  <link rel="stylesheet" href="../css/iniciar_sesion.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar-site">
+      <a class="brand" href="#">
+        <img src="../img/logo.png" alt="Logo de la tienda" class="logo-img">
+        <span>Pastelería Mil Sabores</span>
+      </a>
+
+      <!-- Menú centrado -->
+      <nav class="menu" aria-label="principal">
+        <a href="index.html">Home</a>
+        <a href="productos.html">Productos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="blog.html">Blog</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <!-- Carrito a la derecha -->
+      <div class="cta">
+        <a class="cart" href="#carrito">
+          <img src="../img/carrito.png" alt="Carrito" class="cart-icon">
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div> <!-- cierra .container -->
+  </header>
+
+  <!--Formulario login -->
+  <main>
+    <div class="container mt-5"></div>
+
+    <section class="login-box">
+      <img src="../img/logo.png" alt="Logo Pastelería" class="logo-login">
+      <h2>Iniciar sesión</h2>
+
+      <div id="mensajes"></div>
+
+      <form>
+        <label for="email">Nombre o correo electrónico</label>
+        <input type="text" id="email" placeholder="Correo o usuario">
+
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" placeholder="********">
+
+        <button type="button" class="btn btn-primary w-100" onclick="validarForm2()">Iniciar Sesión</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- js) -->
+  <script src="../js/iniciar_sesion.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,111 @@
+<!doctype html> 
+<html lang="es">
+<head>
+  <!-- Configuración básica -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Usuarios — Dashboard</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="../css/usuario_admin.css">
+
+  <!-- Librería de iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="layout">
+   
+    <!-- Sidebar lateral -->
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <i class="fa-solid fa-cookie-bite"></i><span>Compañia</span>
+      </div>
+      <nav class="sb-nav">
+        <!-- Link al panel de control -->
+        <a class="sb-link" href="home_admin.html">
+          <i class="fa-solid fa-table-columns"></i><span>Panel de control</span>
+        </a>
+        <!-- Página actual: Usuarios -->
+        <a class="sb-link active" href="#">
+          <i class="fa-solid fa-users"></i><span>Usuarios</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main">
+      <!-- Barra superior -->
+      <header class="topbar">
+        <h1>Usuarios</h1>
+        <button class="icon-btn" aria-label="Notificaciones">
+          <i class="fa-regular fa-bell"></i>
+        </button>
+      </header>
+
+      <!-- Panel central -->
+      <section class="panel">
+        <!-- Herramientas: filtros, búsqueda y nuevo usuario -->
+        <div class="toolbar">
+          <div class="left">
+            <!-- Filtro por estado -->
+            <label class="sr-only" for="estadoSelect">Estado</label>
+            <select id="estadoSelect">
+              <option value="">Todos los estados</option>
+              <option value="Activo">Activo</option>
+              <option value="Pendiente">Pendiente</option>
+              <option value="Suspendido">Suspendido</option>
+            </select>
+
+            <!-- Número de filas -->
+            <label class="sr-only" for="rowsSelect">Filas</label>
+            <select id="rowsSelect">
+              <option>10</option>
+              <option selected>15</option>
+              <option>20</option>
+              <option>30</option>
+            </select>
+          </div>
+
+          <div class="right">
+            <!-- Barra de búsqueda -->
+            <div class="search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="searchInput" type="search" placeholder="Buscar usuario, email…">
+            </div>
+            <!-- Botón para crear nuevo usuario -->
+            <!-- Botón para crear nuevo usuario -->
+            <a href="registro.html" class="btn primary">
+              <i class="fa-solid fa-user-plus"></i> Nuevo usuario
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Tabla de usuarios -->
+        <div class="table-wrap">
+          <table class="table" id="usersTable" aria-describedby="tabla-usuarios">
+            <thead>
+              <tr>
+                <th data-key="fecha">Fecha</th>
+                <th data-key="id">ID</th>
+                <th data-key="nombre">Nombre</th>
+                <th data-key="email">Email</th>
+                <th data-key="estado">Estado</th>
+                <th data-key="monto" class="text-right">Monto</th>
+                <th>Acciones</th> 
+              </tr>
+            </thead>
+            <tbody></tbody> 
+          </table>
+        </div>
+
+        <!-- Paginación -->
+        <div class="pagination" id="paginacion"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Script  lógica de usuarios -->
+  <script src="../js/usuario_admin.js"></script>
+</body>
+</html>

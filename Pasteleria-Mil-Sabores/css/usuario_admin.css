@@ -1,0 +1,142 @@
+:root{
+  /* Colores y estilos principales de la página */
+  --bg:#fffaf9;           /* fondo principal */
+  --card:#ffffff;         /* fondo de tarjetas */
+  --ink:#5a4634;          /* color café para texto */
+  --muted:#8b7767;        /* texto secundario */
+  --brand:#d8a1a7;        /* color rosa principal */
+  --brand-soft:#fceff0;   /* rosa más suave */
+  --border:#eadfe0;       /* color de bordes */
+  --radius:14px;          /* radios redondeados */
+  --shadow:0 10px 24px rgba(0,0,0,.06); /* sombra suave */
+  --sidebar: #ffffff;     /* fondo del menú lateral */
+  --sidebar-w: 220px;     /* ancho del menú lateral */
+}
+
+/* Reset y estilos base */
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif
+}
+
+/* Layout con barra lateral + contenido */
+.layout{
+  display:grid;
+  grid-template-columns:var(--sidebar-w) 1fr;
+  min-height:100vh
+}
+
+/* Sidebar (menú lateral) */
+.sidebar{
+  background:var(--sidebar);
+  border-right:1px solid var(--border);
+  padding:14px 10px;
+}
+.sb-brand{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:10px}
+.sb-nav{display:flex;flex-direction:column;gap:6px}
+.sb-link{
+  display:flex;gap:10px;align-items:center;
+  padding:8px 10px;border-radius:10px;color:var(--muted)
+}
+.sb-link:hover,.sb-link.active{
+  background:var(--brand-soft);
+  color:var(--ink)
+}
+
+/* Contenido principal */
+.main{display:grid;grid-template-rows:auto 1fr}
+
+/* Barra superior */
+.topbar{
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;
+  padding:12px 16px;background:var(--brand-soft);border-bottom:1px solid var(--border);
+  position:sticky;top:0;z-index:3
+}
+.topbar h1{margin:0;font-size:22px;font-weight:700}
+.icon-btn{
+  border:1px solid var(--border);background:#fff;border-radius:10px;
+  width:36px;height:36px;display:grid;place-items:center;cursor:pointer
+}
+
+/* Panel contenedor */
+.panel{
+  margin:18px;background:var(--card);border:1px solid var(--border);
+  border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden
+}
+
+/* Barra de herramientas */
+.toolbar{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:12px;border-bottom:1px solid var(--border);background:#fffafc
+}
+.toolbar .left,.toolbar .right{display:flex;gap:10px;align-items:center}
+
+/* Selects y búsqueda */
+select{
+  border:1px solid var(--border);border-radius:10px;padding:6px 10px;background:#fff;color:var(--ink)
+}
+.search{
+  display:flex;align-items:center;gap:8px;border:1px solid var(--border);
+  border-radius:10px;padding:6px 10px;background:#fff
+}
+.search input{
+  border:none;outline:none;min-width:220px;background:transparent;color:var(--ink)
+}
+
+/* Botones */
+.btn{
+  border:1px solid var(--border);background:#fff;border-radius:10px;
+  padding:9px 12px;cursor:pointer;color:var(--ink)
+}
+.btn.primary{
+  background:var(--brand);border-color:var(--brand);color:#fff
+}
+
+/* Tabla */
+.table-wrap{overflow:auto;max-height:calc(100vh - 280px)}
+.table{width:100%;border-collapse:separate;border-spacing:0}
+.table thead th{
+  position:sticky;top:0;background:#faf6f7;border-bottom:1px solid var(--border);
+  font-weight:700;text-align:left;padding:11px 12px;color:var(--ink)
+}
+.table tbody td{
+  padding:11px 12px;border-bottom:1px solid var(--border);color:var(--muted)
+}
+.table tbody tr:nth-child(odd){background:#fff}
+.table tbody tr:nth-child(even){background:#fffafc}
+.table tbody tr:hover{background:#f8eef1}
+.text-right{text-align:right}
+
+/* Etiquetas de estado (badges) */
+.badge{
+  display:inline-block;padding:3px 10px;border-radius:999px;
+  font-size:12px;font-weight:600
+}
+.badge.activo{background:#e9f7ec;color:#20643a;border:1px solid #cfead6}
+.badge.pendiente{background:#fff6e5;color:#8a5b00;border:1px solid #ffe1b3}
+.badge.suspendido{background:#fde8ea;color:#7d1f2b;border:1px solid #f6c4cc}
+
+/* Paginación */
+.pagination{
+  display:flex;gap:6px;justify-content:center;align-items:center;
+  padding:12px;background:#fff;border-top:1px solid var(--border)
+}
+.pagination button{
+  border:1px solid var(--border);background:#fff;border-radius:8px;
+  padding:6px 10px;cursor:pointer
+}
+.pagination button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.pagination button:disabled{opacity:.5;cursor:not-allowed}
+
+/* Accesibilidad (solo lectura para lectores de pantalla) */
+.sr-only{position:absolute;left:-9999px}
+
+/* Ajustes responsive para pantallas pequeñas */
+@media (max-width: 860px){
+  .layout{grid-template-columns:1fr}
+  .sidebar{display:none}
+  .search input{min-width:140px}
+}
